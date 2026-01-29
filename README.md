@@ -5,7 +5,7 @@ A beautiful and interactive loading page animation with smooth transitions and m
 ## Demo 🎬
 ![Project Demo](/LoadingPage-Animation-gif.gif)
 
-- [Live-Link](#) *(Add your deployed link here)*
+- [Live-Link](https://saurabh-git-hub.github.io/LoadingPage-Animation/) 
 
 Experience a stunning loading animation that transitions smoothly into your landing page with animated text and curved transitions.
 
